@@ -1,0 +1,118 @@
+rank,brand,slug,category,total_pages,issue_count,pub_count,women_pages,men_pages,top_pub_1,top_pub_2,en_url,zh_hant_url
+1,Dior,dior,luxury,1677,279,27,1599,78,25ans (399p),BAILA (263p),https://richuanda.com/en/brands/dior,https://richuanda.com/zh-hant/brands/dior
+2,BEAMS,beams,women_fashion,1595,250,25,1175,420,Oggi (305p),BAILA (196p),https://richuanda.com/en/brands/beams,https://richuanda.com/zh-hant/brands/beams
+3,KANEBO,kanebo,beauty,1404,237,21,1384,20,VOCE (283p),MAQUIA (228p),https://richuanda.com/en/brands/kanebo,https://richuanda.com/zh-hant/brands/kanebo
+4,UNITED ARROWS,united-arrows,women_fashion,1240,198,24,1066,174,Oggi (477p),BAILA (232p),https://richuanda.com/en/brands/united-arrows,https://richuanda.com/zh-hant/brands/united-arrows
+5,CHANEL,chanel,luxury,1219,266,26,1178,41,25ans (257p),BAILA (203p),https://richuanda.com/en/brands/chanel,https://richuanda.com/zh-hant/brands/chanel
+6,SHISEIDO,shiseido,beauty,1013,241,25,981,32,VOCE (164p),BAILA (145p),https://richuanda.com/en/brands/shiseido,https://richuanda.com/zh-hant/brands/shiseido
+7,SAINT LAURENT,saint-laurent,luxury,937,257,25,909,28,VOCE (126p),25ans (111p),https://richuanda.com/en/brands/saint-laurent,https://richuanda.com/zh-hant/brands/saint-laurent
+8,PRADA,prada,luxury,804,269,26,702,102,25ans (144p),BAILA (63p),https://richuanda.com/en/brands/prada,https://richuanda.com/zh-hant/brands/prada
+9,SHIPS,ships,women_fashion,788,184,20,552,236,Oggi (125p),BAILA (117p),https://richuanda.com/en/brands/ships,https://richuanda.com/zh-hant/brands/ships
+10,SUQQU,suqqu,beauty,782,210,22,778,4,VOCE (158p),MAQUIA (113p),https://richuanda.com/en/brands/suqqu,https://richuanda.com/zh-hant/brands/suqqu
+11,TOMORROWLAND,tomorrowland,women_fashion,769,156,21,702,67,Oggi (224p),BAILA (221p),https://richuanda.com/en/brands/tomorrowland,https://richuanda.com/zh-hant/brands/tomorrowland
+12,Levi’s,levis,mens_unisex,758,208,23,513,245,ViVi (138p),FUDGE (116p),https://richuanda.com/en/brands/levis,https://richuanda.com/zh-hant/brands/levis
+13,DECORTÉ,decorte,beauty,745,201,21,738,7,VOCE (151p),MAQUIA (117p),https://richuanda.com/en/brands/decorte,https://richuanda.com/zh-hant/brands/decorte
+14,LOUIS VUITTON,louis-vuitton,luxury,699,166,24,562,137,25ans (354p),POPEYE (107p),https://richuanda.com/en/brands/louis-vuitton,https://richuanda.com/zh-hant/brands/louis-vuitton
+15,adidas,adidas,mens_unisex,693,194,21,558,135,ViVi (187p),FUDGE (79p),https://richuanda.com/en/brands/adidas,https://richuanda.com/zh-hant/brands/adidas
+16,THREE,three,beauty,664,261,27,532,132,POPEYE (65p),VOCE (65p),https://richuanda.com/en/brands/three,https://richuanda.com/zh-hant/brands/three
+17,UNIQLO,uniqlo,women_fashion,613,161,16,585,28,CanCam (116p),Oggi (94p),https://richuanda.com/en/brands/uniqlo,https://richuanda.com/zh-hant/brands/uniqlo
+18,NARS,nars,beauty,610,209,25,589,21,VOCE (113p),MAQUIA (91p),https://richuanda.com/en/brands/nars,https://richuanda.com/zh-hant/brands/nars
+19,RMK,rmk,beauty,604,201,19,598,6,VOCE (103p),MAQUIA (82p),https://richuanda.com/en/brands/rmk,https://richuanda.com/zh-hant/brands/rmk
+20,ADDICTION,addiction,beauty,574,203,19,563,11,VOCE (100p),BAILA (76p),https://richuanda.com/en/brands/addiction,https://richuanda.com/zh-hant/brands/addiction
+21,KATE,kate,beauty,574,180,21,566,8,CanCam (103p),Oggi (84p),https://richuanda.com/en/brands/kate,https://richuanda.com/zh-hant/brands/kate
+22,LUNASOL,lunasol,beauty,565,178,17,565,0,VOCE (123p),MAQUIA (86p),https://richuanda.com/en/brands/lunasol,https://richuanda.com/zh-hant/brands/lunasol
+23,ZARA,zara,women_fashion,565,133,21,550,15,ViVi (124p),Ray (78p),https://richuanda.com/en/brands/zara,https://richuanda.com/zh-hant/brands/zara
+24,HERMÈS,hermes,luxury,559,190,25,420,139,25ans (153p),POPEYE (71p),https://richuanda.com/en/brands/hermes,https://richuanda.com/zh-hant/brands/hermes
+25,JOURNAL STANDARD,journal-standard,women_fashion,559,146,19,433,126,Oggi (119p),LEE (107p),https://richuanda.com/en/brands/journal-standard,https://richuanda.com/zh-hant/brands/journal-standard
+26,Nike,nike,mens_unisex,557,191,21,374,183,ViVi (119p),POPEYE (97p),https://richuanda.com/en/brands/nike,https://richuanda.com/zh-hant/brands/nike
+27,VASIC,vasic,women_fashion,548,115,10,547,1,Oggi (219p),CanCam (128p),https://richuanda.com/en/brands/vasic,https://richuanda.com/zh-hant/brands/vasic
+28,JILL STUART,jill-stuart,beauty,543,167,16,543,0,VOCE (89p),MAQUIA (65p),https://richuanda.com/en/brands/jill-stuart,https://richuanda.com/zh-hant/brands/jill-stuart
+29,New Balance,new-balance,mens_unisex,530,183,23,404,126,FUDGE (80p),BAILA (79p),https://richuanda.com/en/brands/new-balance,https://richuanda.com/zh-hant/brands/new-balance
+30,ALBION,albion,beauty,486,174,18,482,4,VOCE (106p),MAQUIA (73p),https://richuanda.com/en/brands/albion,https://richuanda.com/zh-hant/brands/albion
+31,SNIDEL,snidel,women_fashion,479,144,14,479,0,CanCam (134p),ViVi (92p),https://richuanda.com/en/brands/snidel,https://richuanda.com/zh-hant/brands/snidel
+32,GUCCI,gucci,luxury,466,184,24,424,42,25ans (137p),FUDGE (47p),https://richuanda.com/en/brands/gucci,https://richuanda.com/zh-hant/brands/gucci
+33,The Shinzone,the-shinzone,women_fashion,465,112,14,462,3,FUDGE (150p),LEE (83p),https://richuanda.com/en/brands/the-shinzone,https://richuanda.com/zh-hant/brands/the-shinzone
+34,L.L.Bean,llbean,mens_unisex,448,114,19,210,238,FUDGE (127p),2nd (95p),https://richuanda.com/en/brands/llbean,https://richuanda.com/zh-hant/brands/llbean
+35,Ralph Lauren,ralph-lauren,women_fashion,446,161,23,233,213,POPEYE (117p),BAILA (58p),https://richuanda.com/en/brands/ralph-lauren,https://richuanda.com/zh-hant/brands/ralph-lauren
+36,GU,gu,women_fashion,444,119,20,437,7,CanCam (107p),non-no (93p),https://richuanda.com/en/brands/gu,https://richuanda.com/zh-hant/brands/gu
+37,Theory,theory,women_fashion,438,133,24,420,18,Oggi (147p),BAILA (125p),https://richuanda.com/en/brands/theory,https://richuanda.com/zh-hant/brands/theory
+38,TOD’S,tods,luxury,436,127,16,422,14,Oggi (213p),Precious (51p),https://richuanda.com/en/brands/tods,https://richuanda.com/zh-hant/brands/tods
+39,LOEWE,loewe,luxury,432,174,21,393,39,25ans (107p),Oggi (72p),https://richuanda.com/en/brands/loewe,https://richuanda.com/zh-hant/brands/loewe
+40,Cartier,cartier,luxury,430,147,22,369,61,25ans (161p),BAILA (40p),https://richuanda.com/en/brands/cartier,https://richuanda.com/zh-hant/brands/cartier
+41,Converse,converse,mens_unisex,428,161,21,269,159,FUDGE (92p),POPEYE (50p),https://richuanda.com/en/brands/converse,https://richuanda.com/zh-hant/brands/converse
+42,CANMAKE,canmake,beauty,412,131,20,409,3,VOCE (77p),ViVi (74p),https://richuanda.com/en/brands/canmake,https://richuanda.com/zh-hant/brands/canmake
+43,ATON,aton,women_fashion,397,106,16,373,24,Oggi (209p),CLUEL (59p),https://richuanda.com/en/brands/aton,https://richuanda.com/zh-hant/brands/aton
+44,CELINE,celine,luxury,384,171,20,357,27,25ans (99p),Oggi (46p),https://richuanda.com/en/brands/celine,https://richuanda.com/zh-hant/brands/celine
+45,Champion,champion,mens_unisex,373,171,25,228,145,FUDGE (68p),POPEYE (45p),https://richuanda.com/en/brands/champion,https://richuanda.com/zh-hant/brands/champion
+46,POLA,pola,beauty,357,151,21,339,18,BAILA (59p),MAQUIA (59p),https://richuanda.com/en/brands/pola,https://richuanda.com/zh-hant/brands/pola
+47,Chaos,chaos,women_fashion,356,89,12,353,3,Oggi (182p),BAILA (117p),https://richuanda.com/en/brands/chaos,https://richuanda.com/zh-hant/brands/chaos
+48,Paraboot,paraboot,mens_unisex,347,130,19,198,149,FUDGE (103p),2nd (63p),https://richuanda.com/en/brands/paraboot,https://richuanda.com/zh-hant/brands/paraboot
+49,Timberland,timberland,mens_unisex,347,118,17,215,132,ViVi (93p),FUDGE (64p),https://richuanda.com/en/brands/timberland,https://richuanda.com/zh-hant/brands/timberland
+50,Clé de Peau Beauté,cle-de-peau,beauty,346,144,20,343,3,MAQUIA (57p),VOCE (57p),https://richuanda.com/en/brands/cle-de-peau,https://richuanda.com/zh-hant/brands/cle-de-peau
+51,MIU MIU,miu-miu,luxury,326,151,21,314,12,25ans (83p),BAILA (39p),https://richuanda.com/en/brands/miu-miu,https://richuanda.com/zh-hant/brands/miu-miu
+52,BOTTEGA VENETA,bottega-veneta,luxury,321,140,22,296,25,25ans (84p),BAILA (52p),https://richuanda.com/en/brands/bottega-veneta,https://richuanda.com/zh-hant/brands/bottega-veneta
+53,PLST,plst,women_fashion,320,100,7,320,0,Oggi (163p),BAILA (62p),https://richuanda.com/en/brands/plst,https://richuanda.com/zh-hant/brands/plst
+54,AURALEE,auralee,women_fashion,319,110,14,198,121,BAILA (92p),MEN’S NON-NO (55p),https://richuanda.com/en/brands/auralee,https://richuanda.com/zh-hant/brands/auralee
+55,Oliver Peoples,oliver-peoples,mens_unisex,319,137,23,281,38,FUDGE (81p),Oggi (50p),https://richuanda.com/en/brands/oliver-peoples,https://richuanda.com/zh-hant/brands/oliver-peoples
+56,John Smedley,john-smedley,mens_unisex,315,138,23,185,130,FUDGE (57p),Oggi (48p),https://richuanda.com/en/brands/john-smedley,https://richuanda.com/zh-hant/brands/john-smedley
+57,Tiffany & Co.,tiffany,luxury,312,127,19,285,27,25ans (114p),Precious (50p),https://richuanda.com/en/brands/tiffany,https://richuanda.com/zh-hant/brands/tiffany
+58,LACOSTE,lacoste,mens_unisex,305,141,22,209,96,FUDGE (47p),Oggi (44p),https://richuanda.com/en/brands/lacoste,https://richuanda.com/zh-hant/brands/lacoste
+59,FENDI,fendi,luxury,303,116,20,288,15,25ans (130p),BAILA (46p),https://richuanda.com/en/brands/fendi,https://richuanda.com/zh-hant/brands/fendi
+60,CEZANNE,cezanne,beauty,298,127,17,296,2,VOCE (56p),MAQUIA (52p),https://richuanda.com/en/brands/cezanne,https://richuanda.com/zh-hant/brands/cezanne
+61,The North Face,the-north-face,mens_unisex,297,116,18,141,156,GO OUT (73p),FUDGE (45p),https://richuanda.com/en/brands/the-north-face,https://richuanda.com/zh-hant/brands/the-north-face
+62,LANCÔME,lancome,beauty,294,116,21,289,5,VOCE (69p),MAQUIA (55p),https://richuanda.com/en/brands/lancome,https://richuanda.com/zh-hant/brands/lancome
+63,SK-II,sk-ii,beauty,294,136,19,290,4,MAQUIA (57p),VOCE (52p),https://richuanda.com/en/brands/sk-ii,https://richuanda.com/zh-hant/brands/sk-ii
+64,Mila Owen,mila-owen,women_fashion,287,83,8,287,0,Oggi (143p),CLASSY. (53p),https://richuanda.com/en/brands/mila-owen,https://richuanda.com/zh-hant/brands/mila-owen
+65,MHL. / MARGARET HOWELL,mhl,women_fashion,286,96,18,183,103,FUDGE (90p),men’s FUDGE (32p),https://richuanda.com/en/brands/mhl,https://richuanda.com/zh-hant/brands/mhl
+66,Dr. Martens,dr-martens,mens_unisex,282,78,16,248,34,ViVi (149p),FUDGE (39p),https://richuanda.com/en/brands/dr-martens,https://richuanda.com/zh-hant/brands/dr-martens
+67,ELIXIR,elixir,beauty,281,110,16,280,1,VOCE (80p),MAQUIA (51p),https://richuanda.com/en/brands/elixir,https://richuanda.com/zh-hant/brands/elixir
+68,A.P.C.,apc,women_fashion,275,101,21,220,55,FUDGE (113p),CLUEL (32p),https://richuanda.com/en/brands/apc,https://richuanda.com/zh-hant/brands/apc
+69,BVLGARI,bvlgari,luxury,267,90,18,260,7,25ans (153p),BAILA (25p),https://richuanda.com/en/brands/bvlgari,https://richuanda.com/zh-hant/brands/bvlgari
+70,LONGCHAMP,longchamp,women_fashion,267,114,12,264,3,Oggi (97p),CLASSY. (40p),https://richuanda.com/en/brands/longchamp,https://richuanda.com/zh-hant/brands/longchamp
+71,Brooks Brothers,brooks-brothers,mens_unisex,263,76,13,98,165,FUDGE (80p),2nd (74p),https://richuanda.com/en/brands/brooks-brothers,https://richuanda.com/zh-hant/brands/brooks-brothers
+72,SANDERS,sanders,mens_unisex,257,69,10,214,43,FUDGE (120p),CLUEL (66p),https://richuanda.com/en/brands/sanders,https://richuanda.com/zh-hant/brands/sanders
+73,POLÈNE,polene,women_fashion,246,77,12,246,0,CanCam (99p),Oggi (59p),https://richuanda.com/en/brands/polene,https://richuanda.com/zh-hant/brands/polene
+74,PAUL & JOE,paul-joe,beauty,239,131,17,236,3,MAQUIA (38p),VOCE (37p),https://richuanda.com/en/brands/paul-joe,https://richuanda.com/zh-hant/brands/paul-joe
+75,VALENTINO,valentino,luxury,230,122,19,209,21,25ans (89p),Oggi (19p),https://richuanda.com/en/brands/valentino,https://richuanda.com/zh-hant/brands/valentino
+76,YAECA,yaeca,women_fashion,229,67,13,157,72,FUDGE (90p),CLUEL (51p),https://richuanda.com/en/brands/yaeca,https://richuanda.com/zh-hant/brands/yaeca
+77,Max Mara,max-mara,women_fashion,228,75,15,227,1,25ans (103p),Precious (50p),https://richuanda.com/en/brands/max-mara,https://richuanda.com/zh-hant/brands/max-mara
+78,Spick & Span,spick-and-span,women_fashion,228,89,13,227,1,Oggi (68p),ViVi (57p),https://richuanda.com/en/brands/spick-and-span,https://richuanda.com/zh-hant/brands/spick-and-span
+79,FRAY I.D,fray-id,women_fashion,217,76,9,216,1,CanCam (98p),Oggi (51p),https://richuanda.com/en/brands/fray-id,https://richuanda.com/zh-hant/brands/fray-id
+80,Vans,vans,mens_unisex,216,88,19,104,112,FUDGE (51p),POPEYE (49p),https://richuanda.com/en/brands/vans,https://richuanda.com/zh-hant/brands/vans
+81,ebure,ebure,women_fashion,210,67,7,210,0,Oggi (138p),BAILA (54p),https://richuanda.com/en/brands/ebure,https://richuanda.com/zh-hant/brands/ebure
+82,HYKE,hyke,women_fashion,210,95,14,199,11,FUDGE (48p),Oggi (46p),https://richuanda.com/en/brands/hyke,https://richuanda.com/zh-hant/brands/hyke
+83,ANATOMICA,anatomica,women_fashion,209,62,13,148,61,FUDGE (106p),CLUEL (36p),https://richuanda.com/en/brands/anatomica,https://richuanda.com/zh-hant/brands/anatomica
+84,Supreme,supreme,mens_unisex,209,66,17,46,163,POPEYE (153p),Oggi (9p),https://richuanda.com/en/brands/supreme,https://richuanda.com/zh-hant/brands/supreme
+85,Repetto,repetto,women_fashion,202,90,15,200,2,FUDGE (58p),CLUEL (47p),https://richuanda.com/en/brands/repetto,https://richuanda.com/zh-hant/brands/repetto
+86,IPSA,ipsa,beauty,198,117,23,179,19,VOCE (34p),MAQUIA (30p),https://richuanda.com/en/brands/ipsa,https://richuanda.com/zh-hant/brands/ipsa
+87,ORBIS,orbis,beauty,197,99,16,195,2,VOCE (47p),MAQUIA (43p),https://richuanda.com/en/brands/orbis,https://richuanda.com/zh-hant/brands/orbis
+88,Birkenstock,birkenstock,mens_unisex,195,119,20,117,78,FUDGE (31p),POPEYE (20p),https://richuanda.com/en/brands/birkenstock,https://richuanda.com/zh-hant/brands/birkenstock
+89,Patagonia,patagonia,mens_unisex,193,60,13,23,170,GO OUT (51p),POPEYE (47p),https://richuanda.com/en/brands/patagonia,https://richuanda.com/zh-hant/brands/patagonia
+90,agnès b.,agnes-b,women_fashion,181,74,17,148,33,FUDGE (71p),POPEYE (24p),https://richuanda.com/en/brands/agnes-b,https://richuanda.com/zh-hant/brands/agnes-b
+91,Barbour,barbour,mens_unisex,175,83,19,78,97,2nd (38p),FUDGE (38p),https://richuanda.com/en/brands/barbour,https://richuanda.com/zh-hant/brands/barbour
+92,REGAL,regal,mens_unisex,171,67,16,119,52,FUDGE (99p),2nd (17p),https://richuanda.com/en/brands/regal,https://richuanda.com/zh-hant/brands/regal
+93,Engineered Garments,engineered-garments,mens_unisex,157,63,12,26,131,2nd (50p),POPEYE (30p),https://richuanda.com/en/brands/engineered-garments,https://richuanda.com/zh-hant/brands/engineered-garments
+94,L’OCCITANE,loccitane,beauty,156,108,21,134,22,BAILA (25p),MAQUIA (24p),https://richuanda.com/en/brands/loccitane,https://richuanda.com/zh-hant/brands/loccitane
+95,Alden,alden,mens_unisex,151,41,10,2,149,2nd (94p),POPEYE (19p),https://richuanda.com/en/brands/alden,https://richuanda.com/zh-hant/brands/alden
+96,Van Cleef & Arpels,van-cleef,luxury,150,76,15,144,6,25ans (66p),BAILA (30p),https://richuanda.com/en/brands/van-cleef,https://richuanda.com/zh-hant/brands/van-cleef
+97,IENA,iena,women_fashion,146,77,13,143,3,Oggi (54p),BAILA (34p),https://richuanda.com/en/brands/iena,https://richuanda.com/zh-hant/brands/iena
+98,BURBERRY,burberry,luxury,136,91,19,106,30,25ans (36p),POPEYE (15p),https://richuanda.com/en/brands/burberry,https://richuanda.com/zh-hant/brands/burberry
+99,ESTÉE LAUDER,estee-lauder,beauty,136,84,18,133,3,MAQUIA (26p),VOCE (22p),https://richuanda.com/en/brands/estee-lauder,https://richuanda.com/zh-hant/brands/estee-lauder
+100,THE ROW,the-row,luxury,128,77,14,105,23,Oggi (28p),BAILA (17p),https://richuanda.com/en/brands/the-row,https://richuanda.com/zh-hant/brands/the-row
+101,URBAN RESEARCH,urban-research,women_fashion,119,70,17,78,41,2nd (27p),non-no (18p),https://richuanda.com/en/brands/urban-research,https://richuanda.com/zh-hant/brands/urban-research
+102,CLINIQUE,clinique,beauty,112,75,20,104,8,VOCE (23p),MAQUIA (21p),https://richuanda.com/en/brands/clinique,https://richuanda.com/zh-hant/brands/clinique
+103,SABON,sabon,beauty,104,73,20,94,10,25ans (16p),Oggi (15p),https://richuanda.com/en/brands/sabon,https://richuanda.com/zh-hant/brands/sabon
+104,excel,excel,beauty,101,68,14,90,11,MAQUIA (22p),ViVi (17p),https://richuanda.com/en/brands/excel,https://richuanda.com/zh-hant/brands/excel
+105,GRAMICCI,gramicci,mens_unisex,94,51,11,13,81,POPEYE (36p),GO OUT (19p),https://richuanda.com/en/brands/gramicci,https://richuanda.com/zh-hant/brands/gramicci
+106,Aēsop,aesop,beauty,77,60,17,49,28,FUDGE (13p),men’s FUDGE (11p),https://richuanda.com/en/brands/aesop,https://richuanda.com/zh-hant/brands/aesop
+107,HAKU,haku,beauty,76,51,16,75,1,Oggi (21p),VOCE (13p),https://richuanda.com/en/brands/haku,https://richuanda.com/zh-hant/brands/haku
+108,DIPTYQUE,diptyque,beauty,73,60,18,56,17,Oggi (12p),FUDGE (11p),https://richuanda.com/en/brands/diptyque,https://richuanda.com/zh-hant/brands/diptyque
+109,PORTER,porter,mens_unisex,71,44,13,23,48,POPEYE (20p),2nd (16p),https://richuanda.com/en/brands/porter,https://richuanda.com/zh-hant/brands/porter
+110,Arc’teryx,arcteryx,mens_unisex,65,37,8,10,55,GO OUT (28p),POPEYE (15p),https://richuanda.com/en/brands/arcteryx,https://richuanda.com/zh-hant/brands/arcteryx
+111,Jo Malone,jo-malone,beauty,52,37,15,43,9,25ans (12p),FUDGE (7p),https://richuanda.com/en/brands/jo-malone,https://richuanda.com/zh-hant/brands/jo-malone
+112,CELFORD,celford,women_fashion,45,27,7,45,0,Oggi (17p),CanCam (10p),https://richuanda.com/en/brands/celford,https://richuanda.com/zh-hant/brands/celford
+113,NANO universe,nano-universe,women_fashion,45,31,12,23,22,Begin (11p),men’s FUDGE (10p),https://richuanda.com/en/brands/nano-universe,https://richuanda.com/zh-hant/brands/nano-universe
+114,TODAYFUL,todayful,women_fashion,33,20,10,33,0,BAILA (13p),LEE (4p),https://richuanda.com/en/brands/todayful,https://richuanda.com/zh-hant/brands/todayful
+115,SLOBE IENA,slobe-iena,women_fashion,18,13,6,18,0,CanCam (10p),CLASSY. (2p),https://richuanda.com/en/brands/slobe-iena,https://richuanda.com/zh-hant/brands/slobe-iena
+116,CLANE,clane,women_fashion,17,15,7,17,0,BAILA (6p),CanCam (2p),https://richuanda.com/en/brands/clane,https://richuanda.com/zh-hant/brands/clane
+117,COMOLI,comoli,mens_unisex,9,5,4,1,8,BRUTUS (4p),POPEYE (3p),https://richuanda.com/en/brands/comoli,https://richuanda.com/zh-hant/brands/comoli
